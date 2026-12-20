@@ -1,5 +1,7 @@
 # camel
 
+> 🧩 **One order, end to end** · [order-integration-hub](https://github.com/Sunil994923/order-integration-hub) → **camel-integration-patterns** → [python-order-integration-platform](https://github.com/Sunil994923/python-order-integration-platform) → [mysql-snowflake-pipeline](https://github.com/Sunil994923/mysql-snowflake-pipeline) → [ai-code-review-agent](https://github.com/Sunil994923/ai-code-review-agent) · [all projects](https://github.com/Sunil994923)
+
 Practical **Apache Camel 4** examples that run on a laptop with **Camel JBang** and **Kaoto**: no Kubernetes, no Maven project, no cloud account.
 
 Every POC is a small YAML route you can run with a single `camel run` command, with sample input, the exact expected output and the errors I hit along the way.
@@ -36,7 +38,7 @@ camel/
 ├── README.md                    you are here
 ├── docs/                        setup, troubleshooting, interview questions (shared by all POCs)
 ├── templates/                   README template every POC follows
-├── reference/                   third-party code for study (apache/camel-examples snapshot), not my work
+├── reference/                   map of upstream apache/camel-examples to these modules
 ├── 01-fundamentals/
 │   ├── README.md                module overview + list of POCs
 │   └── poc-01-hello-route/
@@ -48,7 +50,7 @@ camel/
 
 ## Reference examples
 
-[reference/](reference/) holds an unmodified snapshot of the official [apache/camel-examples](https://github.com/apache/camel-examples) (Apache License 2.0), with a table mapping upstream examples to the modules here. It is study material, not my work, and is excluded from this repository's language statistics.
+[reference/](reference/) maps the official [apache/camel-examples](https://github.com/apache/camel-examples) (Apache License 2.0) to the modules here, so you can study the upstream version of each topic. It is study material, not my work, and is excluded from this repository's language statistics.
 
 ## Conventions
 
@@ -60,9 +62,9 @@ camel/
 
 ## Related repositories
 
-- [order-integration-hub](https://github.com/Sunil994923/engineering-portfolio/tree/main/projects/order-integration-hub): Camel inside a Spring Boot service with Kafka, idempotent consumer, wire tap and dead-letter topic.
+- [order-integration-hub](https://github.com/Sunil994923/order-integration-hub): Camel inside a Spring Boot service with Kafka, idempotent consumer, wire tap and dead-letter topic.
 - `webmethods`: the webMethods side of [12-webmethods-migration](12-webmethods-migration/).
 
 ## License
 
-[MIT](LICENSE) for my own work (everything outside `reference/`). `reference/apache-camel-examples/` is © The Apache Software Foundation under the Apache License 2.0; see its `LICENSE.txt` and `NOTICE.txt`. Apache Camel is a trademark of the Apache Software Foundation.
+[MIT](LICENSE)
