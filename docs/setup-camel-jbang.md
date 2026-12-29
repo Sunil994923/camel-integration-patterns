@@ -56,3 +56,7 @@ jbang app install camel@apache/camel
 | `UnsupportedClassVersionError` | Java older than 17 | Install JDK 21 and check `java -version` again |
 | First run takes a long time | Camel downloads its dependencies once into `%USERPROFILE%\.m2` | Wait; later runs are fast |
 | Behind a corporate proxy, downloads fail | Maven can't reach Maven Central | Configure the proxy in `%USERPROFILE%\.m2\settings.xml` |
+
+## Related training
+
+The longer environment-setup volume is [training/volumes/02-environment-setup/Environment-Setup.pdf](training/volumes/02-environment-setup/Environment-Setup.pdf).

@@ -24,3 +24,7 @@ application-local.properties
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local tooling and generated interview HTML
+.gstack/
+docs/interview/_build/

@@ -6,6 +6,8 @@ The official [apache/camel-examples](https://github.com/apache/camel-examples) (
 git clone --depth 1 https://github.com/apache/camel-examples.git
 ```
 
+The training library's collected official links are in [Official-Documentation-Links.pdf](Official-Documentation-Links.pdf).
+
 ## Useful examples for this repository's modules
 
 | Module | Upstream examples |
